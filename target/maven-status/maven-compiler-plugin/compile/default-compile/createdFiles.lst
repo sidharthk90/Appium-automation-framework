@@ -1,0 +1,9 @@
+org/appiumJava/utils/logUtils.class
+org/appiumJava/core/appiumServiceManager.class
+org/appiumJava/utils/testDataUtils.class
+org/appiumJava/core/configManager.class
+org/appiumJava/utils/waitUtils.class
+org/appiumJava/core/driverFactory.class
+org/appiumJava/utils/gestureUtils.class
+org/appiumJava/utils/screenshotUtils.class
+org/appiumJava/core/capabilitiesFactory.class

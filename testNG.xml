@@ -1,0 +1,15 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >
+<suite name="Mobile Suite" verbose="1">
+
+    <listeners>
+        <listener class-name="org.appiumJava.listeners.TestListener"/>
+    </listeners>
+
+    <test name="Mobile Tests">
+        <parameter name="platform" value="${platform}"/>
+        <classes>
+            <class name="org.appiumJava.tests.SmokeTest"/>
+        </classes>
+    </test>
+
+</suite>

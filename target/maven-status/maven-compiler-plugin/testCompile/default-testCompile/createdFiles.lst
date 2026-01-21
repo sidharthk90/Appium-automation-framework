@@ -1,0 +1,3 @@
+org/appiumJava/listeners/testListener.class
+org/appiumJava/tests/smokeTest.class
+org/appiumJava/base/baseTest.class
